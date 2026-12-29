@@ -12,7 +12,7 @@ sudo apt-get install git
 ```
 - Clone this rep.
 ```sh
-git clone https://github.com/FTTechBrasil/RAK2247.git
+git clone https://github.com/TMXTechHQ/RAK2247.git
 ```
 
 - Go to the cloned rep and change the `.sh` files to executables.
